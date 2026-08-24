@@ -8,19 +8,19 @@ O PlainText App é um gerenciador de senhas simples e didático desenvolvido no 
 
 |
 
-| Nome do Integrante | Papel / Responsabilidades |
+| Nome do Integrante|    | Papel / Responsabilidades |
 
-| Murilo Rafael de Alcantara | Desenvolvimento e Persistência de Dados |
+| Murilo Rafael de Alcantara|  | Desenvolvimento e Persistência de Dados |
 
-| Abel Freire de Andrade | Desenvolvimento e Arquitetura |
+| Abel Freire de Andrade | | Desenvolvimento e Arquitetura |
 
-| Wicttory Leônidas Pontes da Silva | Desenvolvimento UI/UX |
+| Wicttory Leônidas Pontes da Silva | | Desenvolvimento UI/UX |
 
-| Sergio Ademir Rocha do Carmo | Desenvolvimento e Documentação |
+| Sergio Ademir Rocha do Carmo | | Desenvolvimento e Documentação |
 
-| Emanuel Thiago de Souza da Silva | Desenvolvimento e Regras de Negócio |
+| Emanuel Thiago de Souza da Silva | | Desenvolvimento e Regras de Negócio |
 
-| André de Oliveira Sacramento | Desenvolvimento e Testes |
+| André de Oliveira Sacramento | | Desenvolvimento e Testes |
 
 
 💡 Objetivos de Aprendizado
