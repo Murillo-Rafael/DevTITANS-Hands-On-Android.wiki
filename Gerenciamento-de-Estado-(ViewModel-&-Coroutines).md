@@ -18,7 +18,7 @@ Executa operações de leitura e gravação no banco dentro do escopo viewModelS
 
 Mantém o estado da tela preservado mesmo durante rotação de tela ou trocas de contexto.
 
-8. Wiki — Roteiro de Implementação e Tarefas
+# Roteiro de Implementação e Tarefas
 
 # 📋 Etapas do Desenvolvimento
 
