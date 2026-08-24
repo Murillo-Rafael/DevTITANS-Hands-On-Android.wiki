@@ -1,7 +1,7 @@
 
 # 🗺️ Guia de Navegação Interna
 
- |Seção|      | Página |                               | Descrição |
+ |Seção|        | Página |                                      | Descrição |
  
 |  🏗️ |   Arquitetura e Estrutura |  | Mapeamento MVVM, padrão UDF e organização das pastas do repositório.|
 
