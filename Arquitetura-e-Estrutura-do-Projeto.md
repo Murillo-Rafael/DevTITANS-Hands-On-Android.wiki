@@ -1,58 +1,70 @@
-# 🏛️ Padrão Arquitetural MVVM
+
+ # 🏛️ Padrão Arquitetural MVVM
 
 
-O projeto adota a arquitetura MVVM (Model-View-ViewModel) com um fluxo de dados unidirecional (Unidirectional Data Flow - UDF):
+   O projeto adota a arquitetura MVVM (Model-View-ViewModel) com um fluxo de dados unidirecional (Unidirectional Data Flow - UDF):
 
 
-  ┌────────────────────────────────────────────────────────┐
-  │                        VIEW                            │
-  │            (Jetpack Compose UI Screens)                │
-  └──────────────────────────┬─────────────────────────────┘
+    ┌────────────────────────────────────────────────────────┐
+    │                        VIEW                            │
+    │            (Jetpack Compose UI Screens)                │
+    └──────────────────────────┬─────────────────────────────┘
 
-                             │  Dispara Ações/Eventos (ex: onClick)
-                             ▼
+                               │    Dispara Ações/Eventos (ex: onClick)
+                               ▼
 
-  ┌────────────────────────────────────────────────────────┐
-  │                     VIEWMODEL                          │
-  │             (StateFlow / UiState Holder)               │
-  └──────────────────────────┬─────────────────────────────┘
+    ┌────────────────────────────────────────────────────────┐
+    │                     VIEWMODEL                          │
+    │             (StateFlow / UiState Holder)               │
+    └──────────────────────────┬─────────────────────────────┘
 
-                             │  Chama operações assíncronas (Coroutines)
-                             ▼
+                               │    Chama operações assíncronas (Coroutines)
+                               ▼
 
-  ┌────────────────────────────────────────────────────────┐
-  │                    REPOSITORY                          │
-  │        (Abstração da Origem dos Dados)                 │
-  └──────────────────────────┬─────────────────────────────┘
+    ┌────────────────────────────────────────────────────────┐
+    │                    REPOSITORY                          │
+    │        (Abstração da Origem dos Dados)                 │
+    └──────────────────────────┬─────────────────────────────┘
 
-                             │  Executa Queries
-                             ▼
+                               │    Executa Queries
+                               ▼
 
-  ┌────────────────────────────────────────────────────────┐
-  │                    ROOM DATABASE                       │
-  │                  (SQLite Persistente)                  │
-  └──────────────────────────┴─────────────────────────────┘
+    ┌────────────────────────────────────────────────────────┐
+    │                    ROOM DATABASE                       │
+    │                  (SQLite Persistente)                  │
+    └──────────────────────────┴─────────────────────────────┘
 
 
 
 📂 Estrutura do Repositório
 
-DevTITANS-Hands-On-Android/
-├── jetcastersample/             # Projeto oficial de amostra do Google (referência de estudo)
 
-├── PlainText/                   # Projeto principal do aplicativo
+  DevTITANS-Hands-On-Android/
 
-│   └── app/src/main/java/com/devtitans/plaintext/
 
-│       ├── data/                # Entity, DAO, RoomDatabase e Repository
+  ├── jetcastersample/             # Projeto oficial de amostra do Google (referência de estudo)
 
-│       ├── ui/                  # Composables, Screens, Components e Theme
 
-│       ├── navigation/          # NavHost, Rotas e Argumentos
+  ├── PlainText/                   # Projeto principal do aplicativo
 
-│       └── viewmodel/           # ViewModels e definição de UiStates
 
-├── install_android_studio.sh    # Script auxiliar para instalação da IDE no Linux
+  │   └── app/src/main/java/com/devtitans/plaintext/
 
-└── run_android_studio.sh        # Script auxiliar para execução da IDE
+
+  │       ├── data/                # Entity, DAO, RoomDatabase e Repository
+
+
+  │       ├── ui/                  # Composables, Screens, Components e Theme
+
+
+  │       ├── navigation/          # NavHost, Rotas e Argumentos
+
+
+  │       └── viewmodel/           # ViewModels e definição de UiStates
+
+
+  ├── install_android_studio.sh    # Script auxiliar para instalação da IDE no Linux
+
+
+  └── run_android_studio.sh        # Script auxiliar para execução da IDE
 
