@@ -42,6 +42,8 @@ interface PasswordDao {
 
 
 
+
+
 3. Database (AppDatabase.kt) & Repository (PasswordRepository.kt)
 
 O AppDatabase gerencia o SQLite e o PasswordRepository centraliza o fornecimento de dados para a camada de apresentação.
