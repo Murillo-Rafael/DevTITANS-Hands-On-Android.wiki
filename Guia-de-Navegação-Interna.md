@@ -2,7 +2,8 @@
 # 🗺️ Guia de Navegação Interna
 
  |Seção|      | Página |                               | Descrição |
- |  🏗️ |   Arquitetura e Estrutura |  | Mapeamento MVVM, padrão UDF e organização das pastas do repositório.|
+ 
+|  🏗️ |   Arquitetura e Estrutura |  | Mapeamento MVVM, padrão UDF e organização das pastas do repositório.|
 
  |  🛠️ |   Configuração do Ambiente |  | Instruções de execução local, clonagem e uso dos scripts auxiliares.|
 
