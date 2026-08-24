@@ -4,7 +4,8 @@ A camada de dados é responsável pela persistência local das credenciais salva
 
 📄 Componentes Principais
 
-1. Entity (PasswordEntity.kt)
+# 1. Entity (PasswordEntity.kt)
+
 
 Representa a tabela do banco de dados SQLite.
 
@@ -17,9 +18,8 @@ data class PasswordEntity(
     val notes: String? = null
 )
 
+<img width="590" height="499" alt="Imagem SQLite " src="https://github.com/user-attachments/assets/e6ab5607-49b4-4ab0-a8f4-9516d27f149a" />
 
-
-2. DAO (PasswordDao.kt)
 
 Define as operações de acesso aos dados com chamadas suspendíveis e reativas via Flow.
 
