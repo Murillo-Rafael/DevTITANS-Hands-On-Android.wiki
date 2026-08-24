@@ -9,12 +9,19 @@ O PlainText App é um gerenciador de senhas simples e didático desenvolvido no 
 |
 
 | Nome do Integrante | Papel / Responsabilidades |
-| Murilo Rafael de Alcantara | Desenvolvimento e Documentação |
+
+| Murilo Rafael de Alcantara | Desenvolvimento e Persistência de Dados |
+
 | Abel Freire de Andrade | Desenvolvimento e Arquitetura |
+
 | Wicttory Leônidas Pontes da Silva | Desenvolvimento UI/UX |
-| Sergio Ademir Rocha do Carmo | Desenvolvimento e Persistência de Dados |
+
+| Sergio Ademir Rocha do Carmo | Desenvolvimento e Documentação |
+
 | Emanuel Thiago de Souza da Silva | Desenvolvimento e Regras de Negócio |
+
 | André de Oliveira Sacramento | Desenvolvimento e Testes |
+
 
 💡 Objetivos de Aprendizado
 
@@ -37,12 +44,20 @@ Esta aplicação possui finalidade exclusivamente didática. As senhas são arma
 🛠️ Stack Tecnológica
 
 | Tecnologia | Badge | Descrição |
+
 | Kotlin |  | Linguagem oficial para desenvolvimento Android |
+
 | Jetpack Compose |  | Toolkit declarativo para construção de interfaces gráficas |
+
 | Material Design 3 |  | Sistema de design atualizado do Google |
+
 | Room Database |  | Biblioteca de abstração para o SQLite |
+
 | Navigation Compose |  | Biblioteca para transição e rotas entre telas |
+
 | ViewModel |  | Gerenciador do estado da interface durante mudanças de ciclo de vida |
+
 | Coroutines & Flow |  | Concorrência e reatividade assíncrona |
+
 | Gradle |  | Automação e gestão de dependências |
 
