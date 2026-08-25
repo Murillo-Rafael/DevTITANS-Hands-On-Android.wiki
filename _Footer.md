@@ -31,8 +31,8 @@
       <td width="22%" valign="top" align="left">
         <b>🚀 DEVTITANS</b><br><br>
         <sub>• <a href="https://github.com/Murillo-Rafael/DevTITANS-Hands-On-Android">Repositório GitHub</a></sub><br>
-        <sub>• <a href="Fundamentos">Fundamentos Android</a></sub><br>
-        <sub>• <a href="AOSP-Modulo">Hands-On Module</a></sub><br>
+       <sub>• <a href="Fundamentos-Android">Fundamentos Android</a></sub><br>
+        <sub>• <a href="Hands-On-Module">Hands-On Module</a></sub>
         <sub>• <a href="#top">⬆️ Voltar ao Topo</a></sub>
       </td>
     </tr>
