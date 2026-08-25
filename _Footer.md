@@ -1,9 +1,11 @@
+---
 <p align="center">
-  <sub><b>DevTITANS Hands-On Android</b> • Arquitetura AOSP End-to-End</sub><br>
-  <code>Driver Linux</code> ➔ <code>HAL (AIDL)</code> ➔ <code>JNI/Framework</code> ➔ <code>Android App</code>
+  🔒 <b>DevTITANS SafeVault</b> • <i>Gerenciador de Senhas Embarcado & AOSP</i><br>
+  <code>Master Key</code> ➔ <code>AES-256 / Keystore</code> ➔ <code>Hardware HAL</code> ➔ <code>Vault App</code>
 </p>
 <p align="center">
-  <a href="Home">📖 Home</a> • 
-  <a href="#top">⬆️ Voltar ao Topo</a> • 
-  <a href="https://github.com/Murillo-Rafael/DevTITANS-Hands-On-Android">💻 Repositório</a>
+  <a href="Home">🏠 Início</a> • 
+  <a href="Arquitetura-de-Seguranca">🛡️ Segurança & Criptografia</a> • 
+  <a href="Integracao-HAL-Driver">⚙️ Hardware & Driver</a> • 
+  <a href="#top">⬆️ Topo</a>
 </p>
