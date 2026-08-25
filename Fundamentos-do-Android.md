@@ -28,4 +28,4 @@ No desenvolvimento moderno com **Jetpack Compose**, a `MainActivity` serve como 
 
 ## 🎨 3. Arquitetura da Aplicação (MVVM)
 
-O aplicativo adota o padrão **MVVM (Model-View-ViewModel)** recomendado pelo Google:
+O aplicativo adota o padrão **MVVM (Model-View-ViewModel)
