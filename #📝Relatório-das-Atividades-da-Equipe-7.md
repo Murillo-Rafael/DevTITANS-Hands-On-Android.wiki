@@ -18,7 +18,7 @@ Por fim, implementamos a tela de Preferences e conectamos seus campos ao Prefere
 
 <p align="center">
   <img
-    src="https://github.com/Murillo-Rafael/DevTITANS-Hands-On-Android/raw/master/assets/AdicionarNovaSenha.mp4"
+    src="https://github.com/Murillo-Rafael/DevTITANS-Hands-On-Android/raw/master/assets/AdicionarNovaSenha.gif"
     alt="Esquemático do protótipo"
     width="700"
   />
