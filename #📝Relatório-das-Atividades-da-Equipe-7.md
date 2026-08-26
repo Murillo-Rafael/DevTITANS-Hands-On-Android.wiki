@@ -1,7 +1,7 @@
 ## 🔐PlainText App — Documentação Oficial
 
 ### 📱Sobre o Projeto
-Documentação das atividades desenvolvidas no projeto PlainText App é um gerenciador de senhas simples e didático desenvolvido no âmbito do programa DevTITANS Hands-On Android. O seu propósito principal é servir como uma aplicação de estudo prático para consolidar os fundamentos e ferramentas do desenvolvimento Android nativo moderno.
+Documentação das atividades desenvolvidas no projeto PlainText App, um gerenciador de senhas simples e didático desenvolvido no âmbito do programa DevTITANS Hands-On Android. O projeto tem como objetivo proporcionar uma experiência prática de desenvolvimento, permitindo aplicar e consolidar conceitos, boas práticas e ferramentas relacionadas ao desenvolvimento Android nativo moderno.
 
 
 ## Resumo:
